@@ -1,0 +1,2 @@
+# MqttHostingBridge
+MqttHostingBridge for smartbox
